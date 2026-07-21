@@ -1,19 +1,19 @@
-# 👋 Hi there, I'm Darren Cahya Wijaya!
+# Hi there, I'm Darren Cahya Wijaya!
 **Information Systems Graduate | Aspiring Data & Software Engineer**
 
 Welcome to my GitHub profile! I am a highly motivated developer passionate about structuring optimized software architectures, designing scalable backend systems, and deploying predictive machine learning workflows. 
 
 ---
 
-### 🚀 About Me
-* 🎓 Graduated with a near-perfect **3.98 GPA** in Information Systems from **ISTTS**.
-* 🏆 **1st Place Winner** of the Sandbox competition held by **TechConnect Sinarmas Mining** (2023).
-* ⚙️ I focus on building robust databases, secure MVC architectures, and interactive client-server configurations.
-* 🗣️ Multilingual speaker: **Indonesian** (Native), **English** (Professional), **Mandarin** & **Japanese** (Conversational).
+### About Me
+* Graduated with a near-perfect **3.98 GPA** in Information Systems from **ISTTS**.
+* **1st Place Winner** of the Sandbox competition held by **TechConnect Sinarmas Mining** (2023).
+* I focus on building robust databases, secure MVC architectures, and interactive client-server configurations.
+* Multilingual speaker: **Indonesian** (Native), **English** (Professional), **Mandarin** & **Japanese** (Conversational).
 
 ---
 
-### 💻 Technical Arsenal
+### Technical Arsenal
 
 <p align="left">
   <!-- Languages -->
@@ -45,7 +45,7 @@ Welcome to my GitHub profile! I am a highly motivated developer passionate about
 
 ---
 
-### 📂 Highlighted Projects
+### Highlighted Projects
 
 *   🤖 **[Stunting Detection App](https://github.com/Xyvern/Capstone)**
     *   Designed and trained the deep learning predictive model using RNNs and TensorFlow.
@@ -62,16 +62,7 @@ Welcome to my GitHub profile! I am a highly motivated developer passionate about
 
 ---
 
-### 📊 Github Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Xyvern&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xyvern&layout=compact&theme=tokyonight" height="150" />
-</p>
-
----
-
-### ✉️ Connect With Me
+### Connect With Me
 * 🌐 **Live Portfolio:** [xyvern.github.io](https://xyvern.github.io/)
 * 💼 **LinkedIn:** [/in/darrencahyawijaya](https://www.linkedin.com/in/darrencahyawijaya/)
 * 📧 **Email:** [darrencahyawijaya@gmail.com](mailto:darrencahyawijaya@gmail.com)
